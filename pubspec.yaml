@@ -1,0 +1,42 @@
+name: proyecto_guia4
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  
+  # Firebase (mantén o comenta si no lo usas)
+  firebase_core: ^2.24.1
+  firebase_auth: ^4.0.0
+  cloud_firestore: ^4.15.0
+  firebase_storage: ^11.7.6
+  
+  # Paquete del instructor - ¡NO CAMBIES!
+  #auth: ^8.2.0+02#
+  
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.1
+  
+  # ¡IMPORTANTE! Esta versión EXACTA
+  http: 0.13.6
+  
+  crypto: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# ¡SIN dependency_overrides! Déjalo vacío o elimínalo
+# dependency_overrides:
+
+flutter:
+  uses-material-design: true
